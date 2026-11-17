@@ -54,6 +54,20 @@
       gtag('js', new Date());
       gtag('config', 'G-MGTPSRLENQ');
     </script>
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1158459980018636');
+    fbq('track', 'PageView');
+    </script>
+    <!-- End Meta Pixel Code -->
   </head>
   <body>
     <div id="root"></div>
@@ -61,6 +75,10 @@
 
     <!-- Noscript fallback for crawlers/LLMs -->
     <noscript>
+      <!-- Meta Pixel (noscript fallback) -->
+      <img height="1" width="1" hidden
+      src="https://www.facebook.com/tr?id=1158459980018636&ev=PageView&noscript=1"
+      alt="" />
       <style>
         .noscript-wrap{max-width:900px;margin:0 auto;padding:40px 20px;font-family:system-ui,sans-serif;color:#1a1a1a}
         .noscript-wrap h1{font-size:1.75rem;margin-bottom:0.5rem}
