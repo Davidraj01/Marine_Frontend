@@ -12,6 +12,7 @@ import {
 import { ref, uploadBytes, getDownloadURL } from "firebase/storage";
 import { Player } from "@lottiefiles/react-lottie-player";
 import successAnim from "../animations/Success.json";
+import VolunteerCount from "./VolunteerCount";
 
 export default function JoinVolunteerFormInline({ onSubmit }) {
   // 1. STATE
@@ -165,6 +166,8 @@ export default function JoinVolunteerFormInline({ onSubmit }) {
             </p>
           </div>
 
+          <VolunteerCount className="mt-4 justify-center" />
+
           <div className="mt-6 flex flex-col items-center gap-1 text-white/80">
             <div className="flex items-center gap-2">
               <span className="text-lg">👤</span>
@@ -181,7 +184,8 @@ export default function JoinVolunteerFormInline({ onSubmit }) {
 
   return (
     <div className="w-full rounded-2xl overflow-hidden border border-white/10 bg-white/5 p-6 text-white">
-      <h3 className="text-2xl font-semibold mb-6">Join as a Volunteer</h3>
+      <h3 className="text-2xl font-semibold mb-2">Join as a Volunteer</h3>
+      <VolunteerCount className="mb-6" />
 
       <div className="space-y-4">
         {/* ... FILE INPUT SECTION (Keep exactly as before) ... */}
