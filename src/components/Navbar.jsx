@@ -2,6 +2,8 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Logo from "../assets/MBCT-logo.png"; // replace or remove if not present
 
+const OTT_URL = "https://marine-biodiversity-conservation-trust.flicknexs.com/";
+
 export default function Navbar({ visitorCount = 0 }) {
   const [open, setOpen] = useState(false);
 
@@ -93,6 +95,15 @@ export default function Navbar({ visitorCount = 0 }) {
                   Visitors: <span className="font-semibold">{visitorCount}</span>
                 </div>
 
+                <a
+                  href={OTT_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center px-3 py-1.5 border border-white text-white rounded-lg font-medium cursor-pointer whitespace-nowrap hover:bg-white/10 transition"
+                >
+                  ▶ Watch OTT
+                </a>
+
                 <Link
                   to="/donate"
                   className="inline-flex items-center px-3 py-1.5 bg-white text-[#00797f] rounded-lg font-medium shadow-sm hover:scale-[1.02] transition"
@@ -177,13 +188,24 @@ export default function Navbar({ visitorCount = 0 }) {
             </ul>
 
             <div className="flex items-center justify-between pt-2">
-              <Link
-                to="/donate"
-                onClick={() => setOpen(false)}
-                className="inline-block px-4 py-2 bg-white text-[#00797f] rounded-lg font-medium"
-              >
-                Donate
-              </Link>
+              <div className="flex items-center gap-2">
+                <Link
+                  to="/donate"
+                  onClick={() => setOpen(false)}
+                  className="inline-block px-4 py-2 bg-white text-[#00797f] rounded-lg font-medium"
+                >
+                  Donate
+                </Link>
+                <a
+                  href={OTT_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setOpen(false)}
+                  className="inline-block px-4 py-2 border border-white text-white rounded-lg font-medium cursor-pointer whitespace-nowrap"
+                >
+                  ▶ Watch OTT
+                </a>
+              </div>
 
               <div className="text-sm text-white/90">
                 Visitors: <span className="font-semibold">{visitorCount}</span>
