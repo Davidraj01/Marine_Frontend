@@ -10,11 +10,11 @@ import {
 } from "react-icons/fa";
 import emailjs from "@emailjs/browser";
 import SEO from "../components/SEO";
+// ?url makes Vite copy the file into the build and return its final address
+import successAnimation from "../animations/Success.json?url";
 
 /**
  * Contact page with Lottie toast on success (uses <lottie-player> web component)
- *
- * Place your success.json at: public/animations/success.json
  */
 
 export default function Contact() {
@@ -23,9 +23,6 @@ export default function Contact() {
 
   // toast state
   const [toastVisible, setToastVisible] = useState(false);
-
-  // path to your success animation (public folder)
-  const LOTTIE_SRC = "/animations/success.json";
 
   // ensure <lottie-player> webcomponent is loaded (only once)
   useEffect(() => {
@@ -279,7 +276,7 @@ export default function Contact() {
         <div className="fixed right-6 bottom-6 z-50 flex items-center gap-4 bg-white/10 backdrop-blur-xl p-4 rounded-2xl shadow-2xl border border-white/20">
           {/* Lottie Player */}
           <lottie-player
-            src="/src/animations/success.json"
+            src={successAnimation}
             background="transparent"
             speed="1"
             style={{ width: "70px", height: "70px" }}
