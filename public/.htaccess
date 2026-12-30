@@ -1,6 +1,11 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+
+  # The backend only accepts requests from the www address, so send visitors there
+  RewriteCond %{HTTP_HOST} ^marinebiodiversityconservation\.com$ [NC]
+  RewriteRule ^ https://www.marinebiodiversityconservation.com%{REQUEST_URI} [L,R=301]
+
   RewriteRule ^index\.html$ - [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
