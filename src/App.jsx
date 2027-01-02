@@ -31,6 +31,7 @@ const SpeciesDetails = lazy(() => import("./pages/SpeciesDetails"));
 const MarineQuiz = lazy(() => import("./pages/MarineQuiz"));
 const OceanDive = lazy(() => import("./pages/OceanDrive"));
 const MarineNews = lazy(() => import("./pages/MarineNews"));
+const News = lazy(() => import("./pages/News"));
 const Threats = lazy(() => import("./components/Threats"));
 const VolunteerList = lazy(() => import("./components/VolunteerList"));
 const GetInvolved = lazy(() => import("./pages/Blog"));
@@ -163,6 +164,7 @@ export default function App() {
               <Route path="/marine-quiz" element={<MarineQuiz />} />
               <Route path="/ocean-drive" element={<OceanDive />} />
               <Route path="/marine-news" element={<MarineNews />} />
+              <Route path="/news" element={<News />} />
               <Route path="/heros" element={<VolunteerList seo />} />
               <Route path="/deleteaccount" element={<AccountDeletion />} />
               <Route path="/gallery/:albumId" element={<GalleryPage />} />

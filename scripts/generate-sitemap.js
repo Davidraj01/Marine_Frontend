@@ -28,6 +28,7 @@ const staticRoutes = [
   { path: '/marine-life', priority: '0.8', changefreq: 'weekly' },
   { path: '/countries', priority: '0.8', changefreq: 'weekly' },
   { path: '/marine-news', priority: '0.8', changefreq: 'daily' },
+  { path: '/news', priority: '0.8', changefreq: 'daily' },
   { path: '/threats', priority: '0.8', changefreq: 'monthly' },
   { path: '/opine', priority: '0.7', changefreq: 'weekly' },
   { path: '/heros', priority: '0.7', changefreq: 'weekly' },

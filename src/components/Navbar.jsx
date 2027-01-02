@@ -29,6 +29,7 @@ export default function Navbar({ visitorCount = 0 }) {
     // { to: "/careers", label: "Careers" },
     // { to: "/opine", label: "Opine" },
     { to: "/marine-life", label: "Marine Life" },
+    { to: "/news", label: "News" },
     {
       to: "https://blog.marinebiodiversityconservation.com/",
       label: "Blog",
