@@ -494,6 +494,38 @@ export const BLOG_POSTS = [
     dateModified: "2026-12-24T09:53:08+00:00",
     image: `${BLOG_URL}/wp-content/uploads/2026/12/MBCT-49.png`,
   },
+  {
+    url: `${BLOG_URL}/marine-conservation-in-solomon-islands-protecting-ocean-biodiversity/`,
+    headline: "Marine Conservation in Solomon Islands – Protecting Ocean Biodiversity",
+    section: "Marine Conservation in Solomon Islands",
+    datePublished: "2027-01-02T05:34:13+00:00",
+    dateModified: "2027-01-02T05:34:15+00:00",
+    image: `${BLOG_URL}/wp-content/uploads/2027/01/MBCT.png`,
+  },
+  {
+    url: `${BLOG_URL}/marine-biodiversity-solomon-islands-protecting-ocean-life/`,
+    headline: "Marine Biodiversity Solomon Islands – Protecting Ocean Life",
+    section: "Marine Biodiversity Solomon Islands",
+    datePublished: "2027-01-02T05:44:37+00:00",
+    dateModified: "2027-01-02T05:44:38+00:00",
+    image: `${BLOG_URL}/wp-content/uploads/2027/01/MBCT-1.png`,
+  },
+  {
+    url: `${BLOG_URL}/coral-reef-protection-solomon-islands-preserving-marine-biodiversity/`,
+    headline: "Coral Reef Protection Solomon Islands – Preserving Marine Biodiversity",
+    section: "Coral Reef Protection Solomon Islands",
+    datePublished: "2027-01-02T06:57:11+00:00",
+    dateModified: "2027-01-02T06:57:14+00:00",
+    image: `${BLOG_URL}/wp-content/uploads/2027/01/MBCT-2.png`,
+  },
+  {
+    url: `${BLOG_URL}/mangrove-restoration-solomon-islands-protecting-coastal-ecosystems/`,
+    headline: "Mangrove Restoration Solomon Islands – Protecting Coastal Ecosystems",
+    section: "Mangrove Restoration Solomon Islands",
+    datePublished: "2027-01-02T07:08:54+00:00",
+    dateModified: "2027-01-02T07:08:56+00:00",
+    image: `${BLOG_URL}/wp-content/uploads/2027/01/MBCT-3.png`,
+  },
 ];
 
 // Self-contained JSON-LD graph: a Blog entity plus one BlogPosting per post,
